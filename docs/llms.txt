@@ -2,7 +2,7 @@
 
 > AI-powered flashcard app with mnemonic image generation, voice mode, and visual associations for faster, deeper learning. Available free on Google Play.
 
-ASHapp is a mobile learning app (Android) built around the mnemonic and association method — the science-backed technique where linking new information to a vivid mental image or existing memory dramatically improves recall (up to 72% better than repetition alone). The app combines flashcards, AI-generated mnemonic images, speech recognition voice mode, OCR note import, and multilingual support in one tool.
+ASHapp is a mobile learning app (Android) built around the mnemonic and association method — the science-backed technique where linking new information to a vivid mental image or existing memory improves recall (in a classic study, 72% of new words recalled against 46% with repetition alone). The app combines flashcards, AI-generated mnemonic images, speech recognition voice mode, OCR note import, and multilingual support in one tool.
 
 ## Key features
 
